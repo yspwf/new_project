@@ -1,0 +1,142 @@
+/* 菜单栏整体样式 */
+.task-menu {
+  width: 170px;
+  background-color: #efefef; /* 深色主背景 */
+  color: #757575; /* 主要文字颜色 */
+  font-family: 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  box-shadow: 2px 0 10px rgba(0, 0, 0, 0.1);
+  height: 100vh;
+  position: fixed;
+  overflow-y: auto;
+}
+
+/* 菜单标题样式 */
+.menu-header {
+  font-size: 18px;
+  font-weight: 600;
+  padding: 18px 20px;
+  color: #757575; /* 标题使用纯白色增强对比 */
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* 主菜单样式 */
+.main-nav {
+  padding: 10px 0;
+}
+
+.nav-button {
+  width: 100%;
+  padding: 12px 20px;
+  text-align: left;
+  background: none;
+  border: none;
+  color: #757575; /* 普通菜单文字颜色 */
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  border-radius: 0;
+  outline: none;
+}
+
+.nav-button:hover {
+  background-color: #e9f3fb; /* 悬停背景色 */
+  color: #729dc4; /* 悬停文字颜色 */
+}
+
+.nav-button.active {
+  background-color: #e9f3fb;
+  color: #729dc4;
+  position: relative;
+  outline: none;
+}
+
+/* .nav-button.active::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0;
+  height: 100%;
+  width: 4px;
+  background-color: #2b6cb0; /* 选中项左侧指示条 *
+} */
+
+/* 菜单组样式 */
+.menu-group {
+  margin-top: 5px;
+}
+
+.group-header {
+  width: 100%;
+  padding: 12px 20px;
+  text-align: left;
+  background: none;
+  border: none;
+  color: #757575; /* 组标题文字颜色 */
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: all 0.2s ease;
+  outline: none;
+}
+
+.group-header:hover {
+  background-color: #e9f3fb;
+  color: #729dc4;
+  outline: none;
+}
+
+.group-header span{
+  display: inline-block;
+  /* flex:1; */
+  text-align: center;
+}
+
+.arrow {
+  font-size: 12px;
+  transition: transform 0.2s ease;
+}
+
+.arrow.up {
+  transform: rotate(180deg);
+}
+
+/* 下拉子菜单样式 */
+.submenu {
+  background-color: #efefef; /* 子菜单背景色，比主背景稍浅 */
+  /* padding-left: 10px; */
+  border-left: 1px solid rgba(255, 255, 255, 0.05);
+  outline: none;
+}
+
+.submenu-item {
+  width: 100%;
+  padding: 10px 20px 10px 30px; /* 左侧缩进，与主菜单区分 */
+  text-align: left;
+  background: none;
+  border: none;
+  color: #757575; /* 子菜单文字颜色 */
+  font-size: 13px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  outline: none;
+}
+
+.submenu-item:hover {
+  background-color: #e9f3fb;
+  color: #729dc4;
+  outline: none;
+}
+
+.submenu-item.active {
+  /* background-color: #3182ce;
+  color: #ffffff; */
+  background-color: #e9f3fb;
+  color: #729dc4;
+  font-weight: 500;
+  outline: none;
+}
+    

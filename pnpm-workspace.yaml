@@ -1,0 +1,14 @@
+# packages:
+#   # 匹配 packages/ 目录下的所有子文件夹作为包
+#   - 'front/*'
+#   # 匹配 apps/ 目录下的所有子文件夹作为包
+#   - 'server/*'
+#   # 如果你的包在根目录下，也可以直接指定
+#   # - 'foo'
+#   # 排除指定目录（可选）
+#   - '!** /node_modules'
+
+packages:
+  - 'app/*'         # 所有应用
+  - 'packages/*'     # 所有共享包
+  - '!** /node_modules'  # 排除依赖目录
